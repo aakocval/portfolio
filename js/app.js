@@ -53,14 +53,13 @@ var projects = [
         rating: { score: 4.9, count: 14 }
     },
     {
-        name: 'Zero2Seventeen',
-        description: 'A marketplace for outgrown kids\' gear.',
-        responsibilities: 'Started the app from scratch, maintained and added new features.',
-        technology: 'Swift, MVVM-C, Storyboard, Alamofire, Unit Testing',
-        link: 'https://apps.apple.com/au/app/zero2seventeen/id6739604370',
-        screenshots: ['images/work/Zero2Seventeen/1.jpg', 'images/work/Zero2Seventeen/2.jpg', 'images/work/Zero2Seventeen/3.jpg', 'images/work/Zero2Seventeen/4.jpg'],
-        misc: 'five',
-        rating: { score: 5.0, count: 1 }
+        name: 'CoNectar',
+        description: 'Where communities become culture.',
+        responsibilities: 'Started the app from scratch as part of the MVP team, then maintained and added new features.',
+        technology: 'Swift, MVVM-C, Codable, Storyboard, Alamofire, Unit Testing',
+        link: 'https://apps.apple.com/au/app/conectar/id6743191827',
+        screenshots: ['images/work/CoNectar/1.jpg', 'images/work/CoNectar/2.jpg', 'images/work/CoNectar/3.jpg', 'images/work/CoNectar/4.jpg', 'images/work/CoNectar/5.jpg', 'images/work/CoNectar/6.jpg'],
+        misc: 'five'
     },
     {
         name: 'Pinch',
